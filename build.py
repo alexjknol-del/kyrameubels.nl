@@ -414,6 +414,8 @@ def p_partners():
 <div class="card"><h3><a href="https://www.loodgieter-tilburg013.com" target="_blank" rel="noopener">Loodgieter in Tilburg</a></h3><p>Loodgieter voor lekkages, verstoppingen en spoedklussen in Tilburg en omgeving.</p></div>
 <div class="card"><h3><a href="https://slaapbanken.nl/" target="_blank" rel="noopener">Easy Living</a></h3><p>Easy Living is specialist in slaapbanken en opklapbedden, met een showroom in Amsterdam.</p></div>
 <div class="card"><h3><a href="https://www.koning-meubelbekleders.nl/" target="_blank" rel="noopener">meubelstoffeerder</a></h3><p>Koning Meubelbekleders bekleedt en stoffeert banken, stoelen en fauteuils opnieuw.</p></div>
+<div class="card"><h3><a href="https://wooneditie.nl/" target="_blank" rel="noopener">https://wooneditie.nl/</a></h3><p>Wooneditie geeft wooninspiratie en praktische tips over interieur, tuin, verbouwen en duurzaam wonen.</p></div>
+<div class="card"><h3><a href="https://menscorner.nl/radiator-ontluchten/" target="_blank" rel="noopener">Radiator ontluchten</a></h3><p>Men's Corner legt stap voor stap uit hoe een radiator te ontluchten is en wat daarvoor nodig is.</p></div>
 </div></div></section>"""
     write(path,h+footer())
 
