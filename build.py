@@ -418,6 +418,8 @@ def p_partners():
 <div class="card"><h3><a href="https://menscorner.nl/radiator-ontluchten/" target="_blank" rel="noopener">Radiator ontluchten</a></h3><p>Men's Corner legt stap voor stap uit hoe een radiator te ontluchten is en wat daarvoor nodig is.</p></div>
 <div class="card"><h3><a href="https://www.loodgieterdiemen020.nl" target="_blank" rel="noopener">Loodgieter Diemen</a></h3><p>Loodgieter Diemen 020 voert loodgieterswerk uit in Diemen en omgeving.</p></div>
 <div class="card"><h3><a href="https://rankingmasters.nl/linkbuilding/uitbesteden/" target="_blank" rel="noopener">Linkbuilding bedrijf</a></h3><p>Ranking Masters verzorgt linkbuilding voor bedrijven die dit willen uitbesteden.</p></div>
+<div class="card"><h3><a href="https://bnrkantoor.nl/collections/bureaustoelen" target="_blank" rel="noopener">Bureaustoelen</a></h3><p>BNR Kantoor verkoopt kantoormeubilair, waaronder ergonomische bureaustoelen.</p></div>
+<div class="card"><h3><a href="https://www.okika.nl/" target="_blank" rel="noopener">Okika</a></h3><p>Okika verkoopt gordijnen en raamdecoratie op maat.</p></div>
 </div></div></section>"""
     write(path,h+footer())
 
